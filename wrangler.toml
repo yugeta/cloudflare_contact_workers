@@ -1,0 +1,9 @@
+name = "inquiry-worker"
+main = "src/index.js"
+compatibility_date = "2026-12-17"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "inquiry-db"
+database_id = "da982513-e2ac-458d-b5b4-2d4d6b587827"
+migrations_dir = "migrations"
