@@ -1,4 +1,4 @@
-const ALLOWED_ORIGIN = "https://YOUR-PAGES.pages.dev";
+const ALLOWED_ORIGIN = "https://cloudflare-contact-pages.geta1972.workers.dev";
 
 function jsonResponse(data, status = 200) {
   return Response.json(data, {
